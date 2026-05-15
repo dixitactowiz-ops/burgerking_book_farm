@@ -1,0 +1,50 @@
+[
+    {
+        "restaurant": "Burger King",
+        "address": "Unit No RCK 4, Metro Station Rajiv Chowk New Delhi",
+        "pincode": "110001",
+        "phone": "+918655885630",
+        "map": "https://stores.burgerking.in/burger-king-fast-food-restaurant-rajiv-chowk-new-delhi-305469/Map",
+        "website": "https://stores.burgerking.in/burger-king-fast-food-restaurant-rajiv-chowk-new-delhi-305469/Home"
+    },
+    {
+        "restaurant": "Burger King",
+        "address": "Shop No RCK 01 Rajiv Chowk New Delhi",
+        "pincode": "110001",
+        "phone": "+911123415042",
+        "map": "https://stores.burgerking.in/burger-king-fast-food-restaurant-rajiv-chowk-new-delhi-179329/Map",
+        "website": "https://stores.burgerking.in/burger-king-fast-food-restaurant-rajiv-chowk-new-delhi-179329/Home"
+    },
+    {
+        "restaurant": "Burger King",
+        "address": "No E8, Ground & Mezzanine Floor, Rajiv Chowk, Inner Circle Connaught Place New Delhi",
+        "pincode": "110001",
+        "phone": "+911143509889",
+        "map": "https://stores.burgerking.in/burger-king-fast-food-restaurant-connaught-place-new-delhi-179257/Map",
+        "website": "https://stores.burgerking.in/burger-king-fast-food-restaurant-connaught-place-new-delhi-179257/Home"
+    },
+    {
+        "restaurant": "Burger King",
+        "address": "No 68, Ground Floor, Janpath Connaught Place New Delhi",
+        "pincode": "110001",
+        "phone": "+919653270328",
+        "map": "https://stores.burgerking.in/burger-king-fast-food-restaurant-connaught-place-new-delhi-446645/Map",
+        "website": "https://stores.burgerking.in/burger-king-fast-food-restaurant-connaught-place-new-delhi-446645/Home"
+    },
+    {
+        "restaurant": "Burger King",
+        "address": "No 13/29 & 13/30, Ajmal Khan Road Karol Bagh New Delhi",
+        "pincode": "110005",
+        "phone": "+911149045132",
+        "map": "https://stores.burgerking.in/burger-king-fast-food-restaurant-karol-bagh-new-delhi-179260/Map",
+        "website": "https://stores.burgerking.in/burger-king-fast-food-restaurant-karol-bagh-new-delhi-179260/Home"
+    },
+    {
+        "restaurant": "Burger King",
+        "address": "Food Court Counter No 1, Ground Floor, Golden Quadrilateral Dhaula Kuan New Delhi",
+        "pincode": "110006",
+        "phone": "+918373913581",
+        "map": "https://stores.burgerking.in/burger-king-fast-food-restaurant-dhaula-kuan-new-delhi-179440/Map",
+        "website": "https://stores.burgerking.in/burger-king-fast-food-restaurant-dhaula-kuan-new-delhi-179440/Home"
+    }
+]
